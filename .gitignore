@@ -1,0 +1,27 @@
+# Datasets and medical image corpora (large and potentially sensitive)
+/datasets/
+
+# Trained model weights and generated output/features
+/saved_models/
+/outputs/
+*.keras
+*.h5
+*.npy
+*.npz
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+env/
+
+# Local secrets and editor/OS metadata
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
